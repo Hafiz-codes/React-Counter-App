@@ -1,0 +1,56 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.counter-box{
+  align-items: center;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px gray;
+}
+
+h1{
+  font-size: 35px;
+}
+
+h2{
+  font-size: 50px;
+}
+
+button{
+  padding: 12px 25px;
+  margin: 8px;
+  cursor: pointer;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  transition: 0.3sec;
+}
+
+button:hover{
+  transform: scale(1.05);
+}
+
+.increase{
+  background-color: green;
+  color: white;
+}
+
+.decrease{
+  background-color: blue;
+  color: white;
+}
+
+.reset{
+  background-color: red;
+  color: white;
+}
